@@ -19,7 +19,7 @@ mac-setup/
 
 | Topic | Description |
 |-------|-------------|
-| [Fish Shell](terminal/fish-shell.md) | Installing and configuring the Fish shell |
+| [Fish Shell](terminal/fish-starship-setup-guide.md) | Installing and configuring the Fish shell |
 
 *(More notes will be added as I learn and set up new things.)*
 
